@@ -1,0 +1,138 @@
+<?xml version="1.0"?>
+<MountManifest xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <RpfCacheSigHash value="2003060469" />
+  <RpfCacheFilePath>pfm.dat</RpfCacheFilePath>
+  <TargetRpfCacheSigHash value="4015535662" />
+  <Mounts>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>common_0.rpf</Path>
+      <MountPoint>common</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="false" />
+      <Path>movies_0.rpf</Path>
+      <MountPoint>common</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="false" />
+      <Path>shaders_0.rpf</Path>
+      <MountPoint>common</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="false" />
+      <Path>anim_0.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>data_0.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>rowpack_0.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>hd_0.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>levels_0.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>levels_1.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>levels_2.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>levels_3.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>levels_4.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>levels_5.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>levels_6.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>levels_7.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>levels_8.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>levels_9.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>levels_10.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>packs_0.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="false" />
+      <Path>textures_0.rpf</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="false" />
+      <Path>update_2.rpf</Path>
+      <MountPoint>update</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="false" />
+      <Path>update_3.rpf</Path>
+      <MountPoint>update</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="false" />
+      <Path>update_4.rpf</Path>
+      <MountPoint>update_platform</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>update_1.rpf</Path>
+      <MountPoint>update_common</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>common/</Path>
+      <MountPoint>common</MountPoint>
+    </Item>
+    <Item>
+      <IsCrcMount value="true" />
+      <Path>ps4/</Path>
+      <MountPoint>platform</MountPoint>
+    </Item>
+  </Mounts>
+</MountManifest>
